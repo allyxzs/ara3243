@@ -1,0 +1,33 @@
+{
+ "n": 3243,
+ "name": "Bookbinding Technique Coach",
+ "function": "builds a timed step-by-step session plan for bookbinding practice, with rest blocks",
+ "palette": "#fbbf24",
+ "layout": "grid",
+ "port": 32430,
+ "defaults": [
+  8.0,
+  10.0,
+  10.0,
+  3.0
+ ],
+ "result": [
+  150.0,
+  7.5,
+  80.0,
+  46.67
+ ],
+ "inputs": [
+  "Steps in the session",
+  "Minutes per step",
+  "Rest between steps (min)",
+  "Sessions planned"
+ ],
+ "outputs": [
+  "Minutes per session",
+  "Total practice hours",
+  "Focused work (min/session)",
+  "Rest share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 28 #fbbf2445 16 28 16 18 20 V96 #fbbf2430 92 46 92 60 102 #fbbf2474 92 90 92 102 96 V20 #fbbf2492 16 75 16 60 28Z\" fill=\"#fbbf24\"/></svg>"
+}
